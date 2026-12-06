@@ -37,15 +37,6 @@ const barcodeRoutes = require('./src/routes/barcodeRoutes');
 
 
 
-
-// Add with other routes
-
-
-
-
-// Add after other route registrations
-
-
 // Initialize Express app
 const app = express();
 
